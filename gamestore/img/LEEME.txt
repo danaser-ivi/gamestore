@@ -1,0 +1,1 @@
+Carpeta para imágenes locales. El proyecto usa imágenes de prueba desde URLs.

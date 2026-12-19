@@ -1,0 +1,47 @@
+/* Estilos propios de GameStore */
+:root { --azul: #087cf0; --celeste: #24c8ff; }
+html { scroll-behavior: smooth; }
+body {
+  background: radial-gradient(ellipse at top, #102b52 0%, #071426 42%, #03060d 100%);
+  background-attachment: fixed;
+  color: #edf5ff;
+}
+.navbar { background: #030712 !important; border-bottom: 1px solid rgba(36,200,255,.35); }
+.navbar-brand { color: #24c8ff !important; }
+.nav-link { color: #e8f3ff !important; }
+.nav-link:hover { color: #24c8ff !important; }
+.dropdown-menu { background: #0b172b; border: 1px solid #174b80; }
+.dropdown-item { color: #eaf4ff; }
+.dropdown-item:hover { background: #0b65c8; color: white; }
+.hero-img { height: 520px; object-fit: cover; filter: brightness(.48) saturate(1.15); }
+.carousel-caption { bottom: 18%; text-shadow: 0 2px 10px #000; }
+.carousel-caption h2 { font-size: clamp(1.7rem, 4vw, 3.2rem); color: #fff; }
+.carousel-caption p { color: #e5f5ff; }
+.section-title { font-weight: 800; color: #f4f8ff; }
+#productos { color: #eaf3ff; }
+#productos .text-secondary { color: #b8c9df !important; }
+.game-card {
+  background: linear-gradient(145deg, #111f36, #08111f);
+  color: #eaf3ff; border: 1px solid rgba(36,151,255,.28);
+  border-radius: 14px; overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.game-card:hover { transform: translateY(-5px); border-color: rgba(36,200,255,.75); box-shadow: 0 12px 30px rgba(0,115,255,.22); }
+.game-img { height: 210px; object-fit: cover; }
+.price { color: #39c5ff; font-size: 1.35rem; font-weight: 800; margin-bottom: .75rem; }
+.btn-game { background: linear-gradient(90deg,#0759c7,#087cf0); border: 1px solid #2aa9ff; color: white; font-weight: 700; }
+.btn-game:hover { background: linear-gradient(90deg,#087cf0,#16b8ff); color: white; }
+.about-section { background: linear-gradient(120deg,#071426,#0b2850); border-top: 1px solid rgba(36,200,255,.2); border-bottom: 1px solid rgba(36,200,255,.2); color: #eaf3ff; }
+.about-text { max-width: 760px; line-height: 1.8; color: #c8d9ed; }
+.site-footer { background: #02050c; color: #dceaff; border-top: 2px solid #087cf0; }
+.site-footer h5 { color: #24c8ff; }
+.site-footer a { color: #9bcfff; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+#mensaje-carrito { background: #0b2c4e; border-color: #1688db; color: #eaf7ff; }
+@media (max-width:576px) {
+  .hero-img { height: 330px; }
+  .carousel-caption { bottom: 12%; }
+  .carousel-caption p { font-size: .9rem; }
+  .game-img { height: 190px; }
+}
